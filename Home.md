@@ -5,37 +5,37 @@ This is a first attempt to document the repo in a consistent way.
 ---
 
 * Main directory:
-	1. bdt_aucs.csv 
-	Table with AUC (Area Under Curve) for different r_inv and masses. Seems to be an output of some macro.
+1. bdt_aucs.csv 
+Table with AUC (Area Under Curve) for different r_inv and masses. Seems to be an output of some macro.
 
-	2. CITATIONS.md
-	Links to interesting papers with short comments on the main conclusions that can be useful for the implementation of this framework.      
+2. CITATIONS.md
+Links to interesting papers with short comments on the main conclusions that can be useful for the implementation of this framework.      
 
-	3. default.sh
-	This seems to setup and build autoencode module.
+3. default.sh
+This seems to setup and build autoencode module.
 
-	4. driver.py
-	Script that allows to apply selections and convert input ROOT files to h5 format.
+4. driver.py
+Script that allows to apply selections and convert input ROOT files to h5 format.
 
-	5. newplots.ipynb
-	Script that allows to plot AUC plots (2D, distributions as a function of r_inv or Z' mass). It also plots distributions of input variables for QED and signals + reconstructions. Finally, it plots reconstruction error and ROC curves.
+5. newplots.ipynb
+Script that allows to plot AUC plots (2D, distributions as a function of r_inv or Z' mass). It also plots distributions of input variables for QED and signals + reconstructions. Finally, it plots reconstruction error and ROC curves.
 
-	6. plotAUC.py
-	Another plotting macro for AUC. This one requires JSON file as an input (which doesn't seem to be present in the repo).
+6. plotAUC.py
+Another plotting macro for AUC. This one requires JSON file as an input (which doesn't seem to be present in the repo).
 
-	7. plots.ipynb
-	This is probably and old plotting macro that was replaced by new plots.ipynb. Most likely it can be removed.
+7. plots.ipynb
+This is probably and old plotting macro that was replaced by new plots.ipynb. Most likely it can be removed.
 
-	8. README.md
-	The main readme file of the repo.
+8. README.md
+The main readme file of the repo.
 
-	9. test.ipynb
-	Script that loads/downloads events and performs training of a basic autoencoder.
+9. test.ipynb
+Script that loads/downloads events and performs training of a basic autoencoder.
 
 
 ---
 -> autoencode
-	* 
+	
 
 ---
 -> conversion
@@ -45,8 +45,9 @@ This is a first attempt to document the repo in a consistent way.
 
 ---
 -> docs
-	* module_help.md
-	Contains useful information on how to setup the environment, run jupyter notebooks and user utils module. Should be moved to GitHub wiki.
+* module_help.md
+Contains useful information on how to setup the environment, run jupyter notebooks and user utils module. Should be moved to GitHub wiki.
+
 ---
 -> plot
 
@@ -54,6 +55,3 @@ This is a first attempt to document the repo in a consistent way.
 -> selection
 
 ---
-
-
-#physics/ETH
