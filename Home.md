@@ -87,4 +87,19 @@ Entry point to plotting macros. I don't think we need it neither.
 ---
 -> selection
 
+* setup.sh
+
+Sets up CMSSW.
+
+
+* SVJselection.py
+
+Empty file -> to be removed.
+
+* bin
+
+Directory containing code to pre-select events for the analysis (can be added to CMSSW?).
+
+
+
 ---
