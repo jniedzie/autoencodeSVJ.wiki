@@ -49,6 +49,16 @@ Script that loads/downloads events and performs training of a basic autoencoder.
 ---
 -> conversion
 
+* h5converted.py
+
+Converts data to Energy Flow Polynomials (EPFs) using the energyflow module.
+
+
+* setup.sh
+
+Sets the environment (including DELPHES) and imports energyflow module (or installs it if needed).
+
+
 ---
 -> data
 
