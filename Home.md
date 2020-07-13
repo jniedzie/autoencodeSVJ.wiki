@@ -60,6 +60,17 @@ Contains useful information on how to setup the environment, run jupyter noteboo
 
 ---
 -> plot
+* compare.cpp
+
+This just draws a comparison of plots in two input files. I don't think we need to keep this in the repo.
+
+* plot.cpp
+
+Simple plotting macro for jet pt and n leptons. This I think we can also delete.
+
+* plot.py
+
+Entry point to plotting macros. I don't think we need it neither.
 
 ---
 -> selection
