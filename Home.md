@@ -52,6 +52,8 @@ Script that loads/downloads events and performs training of a basic autoencoder.
 ---
 -> data
 
+Directory empty. Maybe this is where downloaded data is cached - to be seen.
+
 ---
 -> docs
 * module_help.md
