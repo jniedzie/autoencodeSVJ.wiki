@@ -43,9 +43,7 @@ Script that loads/downloads events and performs training of a basic autoencoder.
 
 
 ---
--> autoencode
-
-This is the main autoencoder directory which. Will need more detailed description.
+-> [autoencode](https://github.com/jniedzie/autoencodeSVJ/wiki/autoencode-module)
 
 ---
 -> conversion
