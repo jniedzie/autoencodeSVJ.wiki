@@ -62,13 +62,6 @@ Sets the environment (including DELPHES) and imports energyflow module (or insta
 -> data
 
 Directory empty. Maybe this is where downloaded data is cached - to be seen.
-
----
--> docs
-* module_help.md
-
-Contains useful information on how to setup the environment, run jupyter notebooks and user utils module. Should be moved to GitHub wiki.
-
 ---
 -> plot
 * compare.cpp
