@@ -35,3 +35,15 @@ This will start a jupyter server, which will take over the terminal. To stop thi
 To access the server from your host computer, go into a web browser and navigate to `localhost:8888/tree`. This will take you to an interactive screen showing the directory you were in when you ran the 'jupyer notebook' command above. You can navigate around from there, and create a new notebnook using `new -> Python2`. You can also experiment with other types of notebooks, such as the `ROOTC++` notebook. 
 
 </br>
+
+## Using the Python module
+
+Now we're at the last step (*finally*). In your python environment (i.e. within a running jupyter notebook, or a python shell), run the command
+
+```Python
+import autoencodeSVJ.utils as utils
+```
+
+This will import all of the utilities from the autoencodeSVJ module under the name `utils`. From there, you can mostly just use the `utils.BDT_load_all_data` function, which will load the data and return it in the format `(X,Y), (X_test,Y_test)`.
+
+This function is well documented, so to see more information simply run `help(utils.BDT_load_all_data)`. This will print a helpful message explaining the function, all of its arguments, and its return values.
