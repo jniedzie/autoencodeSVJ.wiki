@@ -19,7 +19,10 @@ This seems to setup and build autoencode module.
 
 4. driver.py
 
-Script that allows to apply selections and convert input ROOT files to h5 format.
+Script that allows to apply selections and convert input ROOT files to h5 format. To see general driver behavior, run python driver.py -h using any old python installation. Options:
+
+select: select events from a delphes root file, use -h for more info
+convert: convert selections into h5 files (trainable data)
 
 5. newplots.ipynb
 
