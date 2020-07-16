@@ -23,7 +23,7 @@ Script that allows to apply selections and convert input ROOT files to h5 format
 
 5. newplots.ipynb
 
-Script that allows to plot AUC plots (2D, distributions as a function of r_inv or Z' mass). It also plots distributions of input variables for QED and signals + reconstructions. Finally, it plots reconstruction error and ROC curves.
+Script that allows to plot AUC plots (2D, distributions as a function of r_inv or Z' mass). It also plots distributions of input variables for QCD and signals + reconstructions. Finally, it plots reconstruction error and ROC curves.
 
 6. plotAUC.py
 
