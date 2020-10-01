@@ -25,6 +25,15 @@ pip install h5py sklearn pandas numpy matplotlib prettytable theano
 python runAnalysis.py
 ```
 
+* Running the code with python 2:
+In Python 2, Keras had support for different backends. Make sure to use TensorFlow backend by setting this variable:
+
+```
+export KERAS_BACKEND=tensorflow
+```
+
+
+
 
 
 * Fixing autoencode module import issues with Python 2:
