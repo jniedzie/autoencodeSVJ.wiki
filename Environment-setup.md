@@ -16,7 +16,7 @@ conda activate ml
 
 ```
 conda install ipython keras
-pip install h5py sklearn pandas numpy matplotlib prettytable
+pip install h5py sklearn pandas numpy matplotlib prettytable theano
 ```
 
 4. Test by running the default script:
