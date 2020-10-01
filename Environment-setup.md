@@ -15,7 +15,7 @@ conda activate ml
 3. Install additional packages:
 
 ```
-conda install ipython
+conda install ipython keras
 pip install h5py sklearn pandas numpy matplotlib prettytable
 ```
 
