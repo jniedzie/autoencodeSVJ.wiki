@@ -1,4 +1,4 @@
-## Setting up the python environment
+## Setting up Jupyter Notebooks
 
 Navigate to the repository head directory, and then do
 
