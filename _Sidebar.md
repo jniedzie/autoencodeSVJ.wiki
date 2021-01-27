@@ -1,6 +1,7 @@
 * [Main](https://github.com/jniedzie/autoencodeSVJ/wiki)
 
 * [Pre-selections](https://github.com/jniedzie/autoencodeSVJ/wiki/Pre-selections)
+* [ROOT to h5 conversion](https://github.com/jniedzie/autoencodeSVJ/wiki/ROOT-to-h5-conversion)
 * [h5 files analysis](https://github.com/jniedzie/autoencodeSVJ/wiki/h5-files-analysis)
 * Old instructions:
   * [Environment setup](https://github.com/jniedzie/autoencodeSVJ/wiki/Environment-setup)
