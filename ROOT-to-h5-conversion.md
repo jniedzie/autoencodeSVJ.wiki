@@ -22,19 +22,37 @@ myRootFile.root: 0 1 2 3 4 5 6 7 8 9
 
 You can also have a look at example files in `rootToH5converter` directory (`test_selections*.txt`).
 
-Once you have the selections file ready, open rootToH5.py and edit these two variables:
+Once you have the selections file ready, you can run the converter specifying path to the selections file:
 
 ```
-input_path = "my_selections.txt"
-output_path = "my_output.h5"
+python rootToH5.py --input my_selections.txt
 ```
 
-pointing to your selections file and desired output file name. Finally, run simply with:
+To see other options, you can run `--help` command:
 
 ```
-python rootToH5.py
+python rootToH5.py --help
+usage: rootToH5.py [-h] [-i INPUT_PATH] [-o OUTPUT_PATH] [-c] [-m MAX_CONSTITUENTS] [-e EFP_BASIS_DEGREE]
+
+Process some integers.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -i INPUT_PATH, --input INPUT_PATH
+                        path to text file with ROOT files' paths and selected events
+  -o OUTPUT_PATH, --output OUTPUT_PATH
+                        output file name (default: output.h5)
+  -c, --constituents    If specified, jte constituents will be stored in the output file.
+  -m MAX_CONSTITUENTS, --max_constituents MAX_CONSTITUENTS
+                        Maximum number of constituents per jet to be stored (default: 100).
+  -e EFP_BASIS_DEGREE, --efp_basis_degree EFP_BASIS_DEGREE
+                        EFPs degree to be calculated and stored in the output file (default: not stored)
 ```
 
 
+Typically, you want to specify also the output path:
 
+```
+python rootToH5.py -i my_selections.txt -o my_data.h5
+```
 
