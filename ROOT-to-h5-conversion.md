@@ -27,14 +27,14 @@ You can also have a look at example files in `rootToH5converter` directory (`tes
 Once you have the selections file ready, you can run the converter specifying path to the selections file:
 
 ```
-python rootToH5.py --input my_selections.txt
+python rootToH5.py -i my_selections.txt -o my_data.h5
 ```
 
 To see other options, you can run `--help` command:
 
 ```
 python rootToH5.py --help
-usage: rootToH5.py [-h] [-i INPUT_PATH] [-o OUTPUT_PATH] [-c] [-m MAX_CONSTITUENTS] [-e EFP_BASIS_DEGREE]
+usage: rootToH5.py [-h] -i INPUT_PATH [-o OUTPUT_PATH] [-c] [-m MAX_CONSTITUENTS] [-e EFP_BASIS_DEGREE]
 
 Process some integers.
 
@@ -52,9 +52,6 @@ optional arguments:
 ```
 
 
-Typically, you want to specify also the output path:
+If everything goes fine, you should see events being processed and then your h5 file being produced.
 
-```
-python rootToH5.py -i my_selections.txt -o my_data.h5
-```
 
