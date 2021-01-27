@@ -1,38 +1,39 @@
 ## ROOT to h5 conversion
 
-This part of the repo allows to apply some pre-selections to events stored in Delphes ROOT files. As a result one obtains a txt file with list of ROOT files and corresponding event numbers for events passing selections.
+ROOT to h5 converter allows to translate events from ROOT files - both Delphes and PFnanoAOD, as well as (with some limited capacity) plain nanoAOD - to the h5 format which is used as an input for the Machine Learning algorithms. The code can be found in `rootToH5converter` directory.
 
-In the future, this module is going to be extended to handle PFnanoAOD as well, or merged with another tool based on RDataFrames of Coffea.
+### Installation
 
-### installation
-
-In `preselections' directory, run cmake to configure and create makefile:
+The converter is all in python, so no compilation is needed. However, there are some libraries that need to be installed, especially the Energy Flow Polynomials (EFPs) library. In order to prepare the environment, run the setup script:
 
 ```
-cmake .
+./setup.sh
 ```
-
-and then compile with:
-
-```
-make
-```
-
-If everything goes well, you should now have an executable called `SVJselection`.
 
 ### Running
 
-In order to run preselections code, you need to create a txt file containing list of input files. An example file is provided in the repo (`preselections/input_file_list.txt`). Once this is done, run application as follows:
+To run the converter, you will need a text file with a list of ROOT files and events selected in from each file. In case you are running with Delphes, this file can be produced using pre-selections module - read more about how to use it [here](https://github.com/jniedzie/autoencodeSVJ/wiki/Pre-selections).
+
+Otherwise, if you just want to include all events, or pick a few manually, create a file that contains name of the ROOT file, followed by colon, followed by event numbers separated by spaces, e.g.:
 
 ```
-./SVJselection input_file_list.txt QCD results/ 0 1000
+myRootFile.root: 0 1 2 3 4 5 6 7 8 9
 ```
 
-where first argument is a path to the input file list, second one is the name of the sample which is used as a prefix for the output files, followed by the output path in which results will be stored. The last two arguments specify first and last event number to analyze.
+You can also have a look at example files in `rootToH5converter` directory (`test_selections*.txt`).
 
-### Modifying
+Once you have the selections file ready, open rootToH5.py and edit these two variables:
 
-In case you want to change values or logic of the cuts, you need to do that directly in the source file. Open `SVJselection.cpp` - values of the cuts are listed on the top, while logic is implemented in the main function. After applying modifications, remember to re-compile with `make`!
+```
+input_path = "my_selections.txt"
+output_path = "my_output.h5"
+```
+
+pointing to your selections file and desired output file name. Finally, run simply with:
+
+```
+python rootToH5.py
+```
 
 
 
