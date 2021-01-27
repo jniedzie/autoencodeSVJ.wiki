@@ -10,7 +10,7 @@ The converter is all in python, so no compilation is needed. However, there are 
 ./setup.sh
 ```
 
-### Running
+### Preparing selections file
 
 To run the converter, you will need a text file with a list of ROOT files and events selected in from each file. In case you are running with Delphes, this file can be produced using pre-selections module - read more about how to use it [here](https://github.com/jniedzie/autoencodeSVJ/wiki/Pre-selections).
 
@@ -21,6 +21,8 @@ myRootFile.root: 0 1 2 3 4 5 6 7 8 9
 ```
 
 You can also have a look at example files in `rootToH5converter` directory (`test_selections*.txt`).
+
+### Running
 
 Once you have the selections file ready, you can run the converter specifying path to the selections file:
 
