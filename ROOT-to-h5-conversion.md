@@ -9,6 +9,7 @@ The converter is all in python, so no compilation is needed. However, there are 
 ```
 conda create -n ml python=3.6.12
 conda activate ml
+pip install awkward
 pip install uproot
 pip install energyflow --user
 
