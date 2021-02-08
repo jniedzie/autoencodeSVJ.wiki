@@ -4,9 +4,15 @@ This part of the repo allows to apply some pre-selections to events stored in De
 
 In the future, this module is going to be extended to handle PFnanoAOD as well, or merged with another tool based on RDataFrames of Coffea.
 
-### installation
+### Installation
 
-In `preselections' directory, run cmake to configure and create makefile:
+In `preselections' directory, if on lxplus - setup the environment:
+
+```
+. setenv.sh
+```
+
+Then, run cmake to configure and create makefile:
 
 ```
 cmake .
