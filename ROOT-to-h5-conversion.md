@@ -4,11 +4,16 @@ ROOT to h5 converter allows to translate events from ROOT files - both Delphes a
 
 ### Installation
 
-The converter is all in python, so no compilation is needed. However, there are some libraries that need to be installed, especially the Energy Flow Polynomials (EFPs) library. In order to prepare the environment, run the setup script:
+The converter is all in python, so no compilation is needed. However, there are some libraries that need to be installed, especially the Energy Flow Polynomials (EFPs) library and Uproot. In order to prepare the environment, run the following commands:
 
 ```
-./setup.sh
+conda create -n ml python=3
+conda activate ml
+pip install uproot
+pip install energyflow --user
 ```
+
+Important: on lxplus conda may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by conda. It should work.
 
 ### Preparing selections file
 
