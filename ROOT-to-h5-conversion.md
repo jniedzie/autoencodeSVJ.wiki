@@ -7,10 +7,13 @@ ROOT to h5 converter allows to translate events from ROOT files - both Delphes a
 The converter is all in python, so no compilation is needed. However, there are some libraries that need to be installed, especially the Energy Flow Polynomials (EFPs) library and Uproot. In order to prepare the environment, run the following commands:
 
 ```
-conda create -n ml python=3
+conda create -n ml python=3.6.12
 conda activate ml
 pip install uproot
 pip install energyflow --user
+
+. /cvmfs/sft.cern.ch/lcg/app/releases/ROOT/6.22.02/x86_64-centos7-gcc48-opt/bin/thisroot.sh
+
 ```
 
 Important: on lxplus conda may complain a bit about non-existing or unaccessible directories - patiently create these directories and change permissions as advised by conda. It should work.
@@ -28,6 +31,13 @@ myRootFile.root: 0 1 2 3 4 5 6 7 8 9
 You can also have a look at example files in `rootToH5converter` directory (`test_selections*.txt`).
 
 ### Running
+
+Before running, you will always need to activate conda environment and source ROOT:
+
+```
+conda activate ml
+. /cvmfs/sft.cern.ch/lcg/app/releases/ROOT/6.22.02/x86_64-centos7-gcc48-opt/bin/thisroot.sh
+```
 
 Once you have the selections file ready, you can run the converter specifying path to the selections file:
 
