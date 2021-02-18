@@ -67,17 +67,16 @@ python train.py
 After the training is done, you should produce files containing areas under ROC curves (AUC's) for different signals. What is important here is the structure of directories containing signal samples - you have to follow this convention:
 
 ```
-1500GeV_0.15/
-1500GeV_0.30/
-1500GeV_0.45/
-1500GeV_0.60/
-1500GeV_0.75/
-2000GeV_0.15/
-2000GeV_0.30/
+1500GeV_0.15/base_3/sample.h5
+1500GeV_0.30/base_3/sample.h5
+1500GeV_0.45/base_3/sample.h5
+1500GeV_0.60/base_3/sample.h5
+1500GeV_0.75/base_3/sample.h5
+2000GeV_0.15/base_3/sample.h5
 ...
 ```
 
-so files for each sample should be stored in a separate directory, which contains mass and r_inv of the sample.
+so files for each sample should be stored in a separate directory, which contains mass and r_inv of the sample, then inside of this directory there is another one specifying EFP base.
 
 TODO: this is quite stupid - we should think of a better way to do that.
 
