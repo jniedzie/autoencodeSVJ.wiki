@@ -45,3 +45,19 @@ as well as number of models to be trained:
 n_models = 100
 ```
 
+Finally, uncomment the scaler you want to use, together with it's arguments (it was verified that the best one is the "StandardScaler":
+
+
+```
+norm_type="StandardScaler"
+norm_args = {"with_mean"    : True,
+             "copy"         : True,
+             "with_std"     : True,
+             }
+```
+
+Once this is done, you can just run the training:
+
+```
+python train.py
+```
