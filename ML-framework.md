@@ -61,3 +61,47 @@ Once this is done, you can just run the training:
 ```
 python train.py
 ```
+
+### Producing AUC's
+
+After the training is done, you should produce files containing areas under ROC curves (AUC's) for different signals. What is important here is the structure of directories containing signal samples - you have to follow this convention:
+
+```
+1500GeV_0.15/
+1500GeV_0.30/
+1500GeV_0.45/
+1500GeV_0.60/
+1500GeV_0.75/
+2000GeV_0.15/
+2000GeV_0.30/
+...
+```
+
+so files for each sample should be stored in a separate directory, which contains mass and r_inv of the sample.
+
+TODO: this is quite stupid - we should think of a better way to do that.
+
+
+Then, when the directories structure is set, you can modify `produceMissingAucs.py` providing path to training summary files (same as during the training) and path to signal samples:
+
+```
+summary_path = "trainingResults/summary/"
+input_path = "../../data/training_data/all_signals/*/base_3/*.h5"
+```
+
+Next, specify the output path:
+
+```
+AUCs_path = "trainingResults/aucs/"
+```
+
+and run:
+
+```
+python produceMissingAucs.py
+```
+
+
+
+
+
