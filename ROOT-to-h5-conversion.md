@@ -71,3 +71,40 @@ optional arguments:
 If everything goes fine, you should see events being processed and then your h5 file being produced.
 
 
+### Parallel running
+
+In order to make the conversion efficient, one usually needs to run it in parallel on several files. The attempts to do that with Condor were unsuccessful, however we can still spawn conversion processes on several lxplus nodes. In order to do that, use "runParallelLxplus.sh" script, together with "runConversion.sh". In "runConversion.sh" put a correct path here:
+
+```
+cd /afs/cern.ch/work/j/jniedzie/private/svjets/autoencodeSVJ/rootToH5converter
+```
+
+then make sure that the part where names of samples are determined makes sense for your use case:
+
+```
+masses=(1500 2000 2500 3000 3500 4000)
+rinvs=(15 30 45 60 75)
+```
+
+set correct input and output paths:
+
+```
+selections_type=no_lepton_veto_fat_jets
+selections_path=../preselection/results/${selections_type}/SVJ_m${mass}_r${rinv}_selection.txt
+output_path=results/${selections_type}/SVJ_m${mass}_r${rinv}.h5
+```
+
+and finally make sure that the conversion command is what you want (e.g. set the desired EFP basis, or number of constituents to be stored):
+
+```
+python rootToH5.py -i $selections_path -o $output_path -e 3
+```
+
+Once this is ready, check in "runParallelLxplus.sh" that indices of servers and arguments for the "runConversion.sh" scripts are fine and change username to log in to lxplus nodes.
+
+Finally, run it on lxplus (otherwise, if you try do it from a different machine, you may run into trouble with passwords, hosts etc.):
+
+```
+./runParallelLxplus.sh
+```
+
