@@ -8,7 +8,7 @@ First, you need to create a config file that will be used for training and tests
 
 * Where to store trained models, as well as training summary, values of losses after each epoch etc.:
 
-```
+```python
 output_path = "trainingResults/"
 summary_path = output_path+"summary/"
 results_path = output_path+"trainingRuns/"
@@ -16,18 +16,18 @@ AUCs_path = output_path+"aucs/"
 ```
 
 * Which h5 files should be used for training:
-```
+```python
 qcd_path = "../../data/backgrounds/qcd/h5_qcd/*.h5"
 ```
 
 * Where is the testing data stored:
-```
+```python
 input_path = "../../data/training_data/all_signals/*/base_3/*.h5"
 ```
 
 * Training parameters:
 
-```
+```python
 training_params = {
     'batch_size': 32,
     'loss': 'mse',
@@ -44,13 +44,13 @@ target_dim = 8
 
 * Number of models to be trained:
 
-```
+```python
 n_models = 100
 ```
 
 * Select scaler and modify its parameters (it was verified that the best one is the "StandardScaler":
 
-```
+```python
 norm_type="StandardScaler"
 ```
 
@@ -59,7 +59,7 @@ norm_type="StandardScaler"
 
 Training is done in `train.py` script. You should run it providing path to the config, but in the python style - with dots instead of slashes and without .py at the end of the name:
 
-```
+```bash
 python train.py -c configs.autoencoderDefaultConfig
 ```
 
@@ -67,7 +67,7 @@ python train.py -c configs.autoencoderDefaultConfig
 
 After the training is done, you should produce files containing areas under ROC curves (AUC's) for different signals. What is important here is the structure of directories containing signal samples - you have to follow this convention:
 
-```
+```bash
 1500GeV_0.15/base_3/sample.h5
 1500GeV_0.30/base_3/sample.h5
 1500GeV_0.45/base_3/sample.h5
@@ -83,7 +83,7 @@ so files for each sample should be stored in a separate directory, which contain
 
 
 Then, when the directories structure is set, you run `produceMissingAucs.py` providing path to the config (same as during the training):
-```
+```bash
 python produceMissingAucs.py -c configs.autoencoderDefaultConfig
 ```
 
@@ -92,7 +92,7 @@ python produceMissingAucs.py -c configs.autoencoderDefaultConfig
 
 In the ML framework directory, you will find a few scripts that can visualize training results. They all take the same config path as an argument. Here is a list of commands that may be useful:
 
-```
+```bash
 # Produces a table with AUC's for different signals
 python drawAUCtable.py -c configs.autoencoderDefaultConfig
 
