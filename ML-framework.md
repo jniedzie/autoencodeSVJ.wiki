@@ -99,13 +99,16 @@ python drawAUCtable.py -c configs.autoencoderDefaultConfig
 # Draws ROC curves for different signals (you may want to modify masses and r_invs inside of the script)
 python drawROCcurves.py -c configs.autoencoderDefaultConfig
 
-# Draws comparison of input and reconstructed variables distributions (you may want to modify masses and r_invs inside of the script)
+# Draws comparison of input and reconstructed variables distributions 
+# (you may want to modify masses and r_invs inside of the script)
 python drawReconstructedVariables.py -c configs.autoencoderDefaultConfig
 
-# Draws reconstruction loss for background and signals (you may want to modify masses and r_invs inside of the script)
+# Draws reconstruction loss for background and signals 
+# (you may want to modify masses and r_invs inside of the script)
 python drawReconstructionLoss.py -c configs.autoencoderDefaultConfig
 
-# Prepares histograms for the statistical analysis (you may want to modify masses and r_invs inside of the script)
+# Prepares histograms for the statistical analysis 
+# (you may want to modify masses and r_invs inside of the script)
 python produceMtPlots.py -c configs.autoencoderDefaultConfig
 
 ```
