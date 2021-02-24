@@ -96,6 +96,8 @@ In the ML framework directory, you will find a few scripts that can visualize tr
 # Produces a table with AUC's for different signals
 python drawAUCtable.py -c configs.autoencoderDefaultConfig
 
+# Draws ROC curves for different signals (you may want to modify masses and r_invs inside of the script)
+python drawROCcurves.py -c configs.autoencoderDefaultConfig
 
 ```
 
