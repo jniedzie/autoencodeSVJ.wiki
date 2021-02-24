@@ -102,6 +102,9 @@ python drawROCcurves.py -c configs.autoencoderDefaultConfig
 # Draws comparison of input and reconstructed variables distributions (you may want to modify masses and r_invs inside of the script)
 python drawReconstructedVariables.py -c configs.autoencoderDefaultConfig
 
+# Draws reconstruction loss for background and signals (you may want to modify masses and r_invs inside of the script)
+python drawReconstructionLoss.py -c configs.autoencoderDefaultConfig
+
 ```
 
 
