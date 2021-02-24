@@ -88,7 +88,7 @@ python produceMissingAucs.py -c configs.autoencoderDefaultConfig
 ```
 
 
-### Plotting results
+### Plotting and analyzing results
 
 In the ML framework directory, you will find a few scripts that can visualize training results. They all take the same config path as an argument. Here is a list of commands that may be useful:
 
@@ -104,6 +104,9 @@ python drawReconstructedVariables.py -c configs.autoencoderDefaultConfig
 
 # Draws reconstruction loss for background and signals (you may want to modify masses and r_invs inside of the script)
 python drawReconstructionLoss.py -c configs.autoencoderDefaultConfig
+
+# Prepares histograms for the statistical analysis (you may want to modify masses and r_invs inside of the script)
+python produceMtPlots.py -c configs.autoencoderDefaultConfig
 
 ```
 
