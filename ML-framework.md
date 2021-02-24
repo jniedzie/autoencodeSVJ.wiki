@@ -2,27 +2,30 @@ The ML framework allows to train different NN architectures, evaluate them and p
 
 TODO: list modules or link to the common conda env.
 
-### Training
+### Prepare a config
 
-First, edit `train.py` script in case you want to train the auto-encoder for SV jets. Otherwise, probably the best would be to copy this script and modify for your application.
+First, you need to create a config file that will be used for training and tests. Go to "configs" directory and copy one of the default configs. Then, in the config, you can modify many settings, including:
 
-Training will create output files containing trained model, as well as training summary, values of losses after each epoch etc. In order to store them, set the following paths:
+* Where to store trained models, as well as training summary, values of losses after each epoch etc.:
 
 ```
 output_path = "trainingResults/"
 summary_path = output_path+"summary/"
 results_path = output_path+"trainingRuns/"
+AUCs_path = output_path+"aucs/"
 ```
 
-
-Next, specify which h5 files should be used for training:
-
+* Which h5 files should be used for training:
 ```
 qcd_path = "../../data/backgrounds/qcd/h5_qcd/*.h5"
 ```
 
+* Where is the testing data stored:
+```
+input_path = "../../data/training_data/all_signals/*/base_3/*.h5"
+```
 
-Then, you can specify training parameters:
+* Training parameters:
 
 ```
 training_params = {
@@ -39,27 +42,25 @@ training_params = {
 target_dim = 8
 ```
 
-as well as number of models to be trained:
+* Number of models to be trained:
 
 ```
 n_models = 100
 ```
 
-Finally, uncomment the scaler you want to use, together with it's arguments (it was verified that the best one is the "StandardScaler":
-
+* Select scaler and modify its parameters (it was verified that the best one is the "StandardScaler":
 
 ```
 norm_type="StandardScaler"
-norm_args = {"with_mean"    : True,
-             "copy"         : True,
-             "with_std"     : True,
-             }
 ```
 
-Once this is done, you can just run the training:
+
+### Training
+
+Training is done in `train.py` script. You should run it providing path to the config, but in the python style - with dots instead of slashes and without .py at the end of the name:
 
 ```
-python train.py
+python train.py -c configs.autoencoderDefaultConfig
 ```
 
 ### Producing AUC's
@@ -78,26 +79,12 @@ After the training is done, you should produce files containing areas under ROC 
 
 so files for each sample should be stored in a separate directory, which contains mass and r_inv of the sample, then inside of this directory there is another one specifying EFP base.
 
-TODO: this is quite stupid - we should think of a better way to do that.
+**TODO: this is quite stupid - we should think of a better way to do that.**
 
 
-Then, when the directories structure is set, you can modify `produceMissingAucs.py` providing path to training summary files (same as during the training) and path to signal samples:
-
+Then, when the directories structure is set, you run `produceMissingAucs.py` providing path to the config (same as during the training):
 ```
-summary_path = "trainingResults/summary/"
-input_path = "../../data/training_data/all_signals/*/base_3/*.h5"
-```
-
-Next, specify the output path:
-
-```
-AUCs_path = "trainingResults/aucs/"
-```
-
-and run:
-
-```
-python produceMissingAucs.py
+python produceMissingAucs.py -c configs.autoencoderDefaultConfig
 ```
 
 
