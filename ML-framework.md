@@ -88,6 +88,16 @@ python produceMissingAucs.py -c configs.autoencoderDefaultConfig
 ```
 
 
+### Plotting results
+
+In the ML framework directory, you will find a few scripts that can visualize training results. They all take the same config path as an argument. Here is a list of commands that may be useful:
+
+```
+# Produces a table with AUC's for different signals
+python drawAUCtable.py -c configs.autoencoderDefaultConfig
+
+
+```
 
 
 
