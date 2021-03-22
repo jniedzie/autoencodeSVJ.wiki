@@ -6,6 +6,9 @@ Then, prepare the input data following instructions in [Input data structure](ht
 
 Instructions on how to prepare the config file: [Preparing config file](https://github.com/jniedzie/autoencodeSVJ/wiki/Preparing-config-file)
 
+Finally, in case you want to extend the ML framework adding a new architecture, follow instructions here:
+* [Implementing new Trainer class](https://github.com/jniedzie/autoencodeSVJ/wiki/Creating-new-Trainer-class)
+* Implementing new Evaluator class (documentation missing)
 
 ### Training
 
