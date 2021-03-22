@@ -5,10 +5,10 @@ TODO: list modules or link to the common conda env.
 
 ### Training
 
-Training is done in `train.py` script. You should run it providing path to the config, but in the python style - with dots instead of slashes and without .py at the end of the name:
+Training is done in `train.py` script. You should run it providing path to the config:
 
 ```bash
-python train.py -c configs.autoencoderDefaultConfig
+python train.py -c config/ae_default.py
 ```
 
 ### Producing AUC's
