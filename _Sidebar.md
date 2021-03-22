@@ -4,6 +4,7 @@
 * [ROOT to h5 conversion](https://github.com/jniedzie/autoencodeSVJ/wiki/ROOT-to-h5-conversion)
 * [h5 files analysis](https://github.com/jniedzie/autoencodeSVJ/wiki/h5-files-analysis)
 * [ML Framework](https://github.com/jniedzie/autoencodeSVJ/wiki/ML-framework)
+  * [Input data structure](https://github.com/jniedzie/autoencodeSVJ/wiki/Input-data-structure)
   * [Preparing config file](https://github.com/jniedzie/autoencodeSVJ/wiki/Preparing-config-file)
   * [Creating specialized Trainer class](https://github.com/jniedzie/autoencodeSVJ/wiki/Creating-new-Trainer-class)
 
