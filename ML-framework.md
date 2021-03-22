@@ -2,7 +2,9 @@ The ML framework allows to train different NN architectures, evaluate them and p
 
 TODO: list modules or link to the common conda env.
 
-Then, prepare the input data following instructions in [Input data structure](https://github.com/jniedzie/autoencodeSVJ/wiki/Input-data-structure)
+Then, prepare the input data following instructions in [Input data structure](https://github.com/jniedzie/autoencodeSVJ/wiki/Input-data-structure).
+
+Instructions on how to prepare the config file: [Preparing config file](https://github.com/jniedzie/autoencodeSVJ/wiki/Preparing-config-file)
 
 
 ### Training
