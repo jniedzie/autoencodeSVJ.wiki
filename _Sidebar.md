@@ -5,6 +5,8 @@
 * [h5 files analysis](https://github.com/jniedzie/autoencodeSVJ/wiki/h5-files-analysis)
 * [ML Framework](https://github.com/jniedzie/autoencodeSVJ/wiki/ML-framework)
   * [Preparing config file](https://github.com/jniedzie/autoencodeSVJ/wiki/Preparing-config-file)
+  * [Creating specialized Trainer class](https://github.com/jniedzie/autoencodeSVJ/wiki/Creating-new-Trainer-class)
+
 
 
 * Old instructions:
