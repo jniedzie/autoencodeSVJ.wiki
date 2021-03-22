@@ -2,6 +2,8 @@ The ML framework allows to train different NN architectures, evaluate them and p
 
 TODO: list modules or link to the common conda env.
 
+Then, prepare the input data following instructions in [Input data structure](https://github.com/jniedzie/autoencodeSVJ/wiki/Input-data-structure)
+
 
 ### Training
 
@@ -13,28 +15,11 @@ python train.py -c config/ae_default.py
 
 ### Producing AUC's
 
-After the training is done, you should produce files containing areas under ROC curves (AUC's) for different signals. What is important here is the structure of directories containing signal samples - you have to follow this convention:
+After the training is done, you should produce files containing areas under ROC curves (AUC's) for different signals. You can run `produceMissingAucs.py` providing path to the config (same as during the training):
 
 ```bash
-1500GeV_0.15/base_3/sample.h5
-1500GeV_0.30/base_3/sample.h5
-1500GeV_0.45/base_3/sample.h5
-1500GeV_0.60/base_3/sample.h5
-1500GeV_0.75/base_3/sample.h5
-2000GeV_0.15/base_3/sample.h5
-...
+python produceMissingAucs.py -c configs/ae_default.py
 ```
-
-so files for each sample should be stored in a separate directory, which contains mass and r_inv of the sample, then inside of this directory there is another one specifying EFP base.
-
-**TODO: this is quite stupid - we should think of a better way to do that.**
-
-
-Then, when the directories structure is set, you run `produceMissingAucs.py` providing path to the config (same as during the training):
-```bash
-python produceMissingAucs.py -c configs.autoencoderDefaultConfig
-```
-
 
 ### Plotting and analyzing results
 
