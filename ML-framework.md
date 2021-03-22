@@ -2,58 +2,6 @@ The ML framework allows to train different NN architectures, evaluate them and p
 
 TODO: list modules or link to the common conda env.
 
-### Prepare a config
-
-First, you need to create a config file that will be used for training and tests. Go to "configs" directory and copy one of the default configs. Then, in the config, you can modify many settings, including:
-
-* Where to store trained models, as well as training summary, values of losses after each epoch etc.:
-
-```python
-output_path = "trainingResults/"
-summary_path = output_path+"summary/"
-results_path = output_path+"trainingRuns/"
-AUCs_path = output_path+"aucs/"
-```
-
-* Which h5 files should be used for training:
-```python
-qcd_path = "../../data/backgrounds/qcd/h5_qcd/*.h5"
-```
-
-* Where is the testing data stored:
-```python
-input_path = "../../data/training_data/all_signals/*/base_3/*.h5"
-```
-
-* Training parameters:
-
-```python
-training_params = {
-    'batch_size': 32,
-    'loss': 'mse',
-    'optimizer': 'adam',
-    'epochs': 200,
-    'learning_rate': 0.00051,
-    'es_patience': 12,
-    'lr_patience': 9,
-    'lr_factor': 0.5
-}
-
-target_dim = 8
-```
-
-* Number of models to be trained:
-
-```python
-n_models = 100
-```
-
-* Select scaler and modify its parameters (it was verified that the best one is the "StandardScaler":
-
-```python
-norm_type="StandardScaler"
-```
-
 
 ### Training
 
