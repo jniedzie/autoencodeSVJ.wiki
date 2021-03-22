@@ -2,13 +2,13 @@ The ML framework allows to train different NN architectures, evaluate them and p
 
 TODO: list modules or link to the common conda env.
 
-Then, prepare the input data following instructions in [Input data structure](https://github.com/jniedzie/autoencodeSVJ/wiki/Input-data-structure).
+### Preparing input data
 
-Instructions on how to prepare the config file: [Preparing config file](https://github.com/jniedzie/autoencodeSVJ/wiki/Preparing-config-file)
+Before any training can be done, you need to prepare the input data - follow instructions in [Input data structure](https://github.com/jniedzie/autoencodeSVJ/wiki/Input-data-structure).
 
-Finally, in case you want to extend the ML framework adding a new architecture, follow instructions here:
-* [Implementing new Trainer class](https://github.com/jniedzie/autoencodeSVJ/wiki/Creating-new-Trainer-class)
-* Implementing new Evaluator class (documentation missing)
+### Preparing config file
+
+Next step is to prepare the config file - instructions on how to do that: [Preparing config file](https://github.com/jniedzie/autoencodeSVJ/wiki/Preparing-config-file)
 
 ### Training
 
@@ -51,5 +51,9 @@ python produceMtPlots.py -c configs/ae_default.py
 
 ```
 
+### Adding new architecture to the framework
 
+In case you want to extend the ML framework adding a new architecture, follow instructions here:
+* [Implementing new Trainer class](https://github.com/jniedzie/autoencodeSVJ/wiki/Creating-new-Trainer-class)
+* Implementing new Evaluator class (documentation missing)
 
