@@ -32,22 +32,22 @@ In the ML framework directory, you will find a few scripts that can visualize tr
 
 ```bash
 # Produces a table with AUC's for different signals
-python drawAUCtable.py -c configs.autoencoderDefaultConfig
+python drawAUCtable.py -c configs/ae_default.py
 
 # Draws ROC curves for different signals (you may want to modify masses and r_invs inside of the script)
-python drawROCcurves.py -c configs.autoencoderDefaultConfig
+python drawROCcurves.py -c configs/ae_default.py
 
 # Draws comparison of input and reconstructed variables distributions 
 # (you may want to modify masses and r_invs inside of the script)
-python drawReconstructedVariables.py -c configs.autoencoderDefaultConfig
+python drawReconstructedVariables.py -c configs/ae_default.py
 
 # Draws reconstruction loss for background and signals 
 # (you may want to modify masses and r_invs inside of the script)
-python drawReconstructionLoss.py -c configs.autoencoderDefaultConfig
+python drawReconstructionLoss.py -c configs/ae_default.py
 
 # Prepares histograms for the statistical analysis 
 # (you may want to modify masses and r_invs inside of the script)
-python produceMtPlots.py -c configs.autoencoderDefaultConfig
+python produceMtPlots.py -c configs/ae_default.py
 
 ```
 
