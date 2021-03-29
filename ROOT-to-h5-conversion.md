@@ -4,7 +4,7 @@ ROOT to h5 converter allows to translate events from ROOT files - both Delphes a
 
 ### Installation
 
-The converter is all in python, so no compilation is needed. However, there are some libraries that need to be installed, especially the Energy Flow Polynomials (EFPs) library and Uproot. In order to prepare the environment, run the following commands:
+The converter is all in python, so no compilation is needed. However, there are some libraries that need to be installed, especially the Energy Flow Polynomials (EFPs) library and Uproot. In order to prepare the environment, either refer to instructions in [Environment setup](https://github.com/jniedzie/autoencodeSVJ/wiki/Environment-setup) or run the following commands:
 
 ```
 conda create -n ml python=3.6.12
