@@ -1,6 +1,4 @@
-The ML framework allows to train different NN architectures, evaluate them and plot performance plots. The code is located in "training" directory. Before running any code in this directory, you'll need to create a conda environment with python 3 and install several modules.
-
-TODO: list modules or link to the common conda env.
+The ML framework allows to train different NN architectures, evaluate them and plot performance plots. The code is located in "training" directory. Before running any code in this directory, you'll need to create a conda environment with python 3 and install several modules. Refer to instructions in [Environment setup](https://github.com/jniedzie/autoencodeSVJ/wiki/Environment-setup).
 
 ### Preparing input data
 
