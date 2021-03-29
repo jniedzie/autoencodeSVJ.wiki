@@ -4,7 +4,7 @@ The `autoencode` directory contains setup and build scripts that prepare the mod
 
 The environment used for training is python 2.7.*, with keras/tensorflow. On lxplus or any tier 3 server you might use the provided setup.sh.
 
-In order to run Jupyter notebooks from `notebooks` directory, follow the [instructions here](https://github.com/jniedzie/autoencodeSVJ/wiki/Environment-setup).
+In order to run Jupyter notebooks from `notebooks` directory, follow the [instructions here](https://github.com/jniedzie/autoencodeSVJ/wiki/Environment-setup-(old)).
 
 ---
 ### Description of notebooks
