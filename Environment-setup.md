@@ -22,6 +22,9 @@ echo -e "\n=== Installing awkward ==="
 conda install -c conda-forge awkward
 echo -e "\n=== Installing uproot ==="
 conda install -c conda-forge uproot
+# In case you need uproot3 for some other applications
+#echo -e "\n=== Installing uproot3 ==="
+#conda install -c conda-forge uproot3
 
 # For the ML framework
 echo -e "\n=== Installing scikit-learn ==="
@@ -30,6 +33,8 @@ echo -e "\n=== Installing pandas ==="
 conda install -c anaconda pandas
 echo -e "\n=== Installing matplotlib ==="
 conda install -c conda-forge matplotlib
+echo -e "\n=== Installing seaborn ==="
+conda install -c anaconda seaborn
 echo -e "\n=== Installing tensorflow ==="
 echo "Check tensorflow version! Tenserflow 2 needed!"
 conda install -c conda-forge tensorflow
