@@ -17,5 +17,13 @@ python produceMtPlots.py -c ../configs/ae_default.py
 The file will be created in the directory specified for plots in the config file.
 
 
-2. 
+2. Creating data-cards
+
+
+In order to prepare data-cards, you need to login to lxplus, install CMSSW (I was using version 10_2_13) and source the environment (`cmsenv`). Then, you can run:
+
+```
+python createDatacards.py -i stat_hists.root -d output_path -m hist -c all 
+```
+
 
