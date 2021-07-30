@@ -9,6 +9,7 @@
   * [Creating specialized Trainer class](https://github.com/jniedzie/autoencodeSVJ/wiki/Creating-new-Trainer-class)
 
 
+* [Statistical analysis](https://github.com/jniedzie/autoencodeSVJ/wiki/Statistical-analysis)
 
 * Old instructions:
   * [Environment setup](https://github.com/jniedzie/autoencodeSVJ/wiki/Environment-setup-(old))
